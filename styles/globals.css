@@ -4,4 +4,6 @@
 
 body {
   @apply bg-gray-900 text-white;
+  direction: rtl;
+  font-family: 'Tajawal', sans-serif;
 }
